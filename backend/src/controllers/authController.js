@@ -1,3 +1,5 @@
+// Testing AIMO GitHub code review integration
+
 import bcrypt from 'bcryptjs';
 import User from '../models/User.js';
 import DoctorProfile from '../models/DoctorProfile.js';
